@@ -1,0 +1,48 @@
+body{
+font-family: Arial;
+background:#1f2a5a;
+color:white;
+text-align:center;
+}
+
+.container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:20px;
+}
+
+.search-box, .weather-box{
+background:white;
+color:black;
+padding:20px;
+border-radius:10px;
+width:250px;
+}
+
+input{
+padding:8px;
+width:70%;
+}
+
+button{
+padding:8px 12px;
+background:orange;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+.console{
+background:#0f1a40;
+margin:30px auto;
+padding:20px;
+width:600px;
+border-radius:10px;
+text-align:left;
+}
+
+#history li{
+cursor:pointer;
+color:blue;
+}
